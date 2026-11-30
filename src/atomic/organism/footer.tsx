@@ -8,7 +8,7 @@ export const Footer = () => (
         <div className="px-0 py-5">
             <div className="ms-s-offset my-2">
                 <div className="row">
-                    <div className="col-lg-2 col-md-12 d-flex flex-column text-center text-lg-start mb-5 mb-lg-0">
+                    <div className="col-lg-2 col-md-12 d-flex flex-column align-items-center align-items-lg-start text-center text-lg-start mb-5 mb-lg-0">
                         <a href={Locale.i18nLink("/")}>
                             <img
                                 src="/img/logo.svg"
