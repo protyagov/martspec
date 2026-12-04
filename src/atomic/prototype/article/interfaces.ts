@@ -8,12 +8,13 @@ export interface IRightColumn {
     IS_HIGH?: boolean;
 }
 
-export interface ILeftColumn {
+export interface ISideColumn {
     ICON?: string;
     CONTENT?: string;
     AUDIO_URL?: string;
     BG_IMAGE?: string;
     IMG_ALT?: string;
+    POSITION?: "left" | "right";
 }
 
 export interface ICallout {
@@ -64,7 +65,7 @@ export interface IArticleSection {
   IMG_ALT: string;
   components?: Components;
   RIGHT_COLUMN?: IRightColumn;
-  LEFT_COLUMN?: ILeftColumn;
+  SIDE_COLUMN?: ISideColumn;
   COMPARISON_CARDS?: IArticleComparison[];
   MEDIA_PANEL?: IMediaPanel;
   IS_SMALL?: boolean;

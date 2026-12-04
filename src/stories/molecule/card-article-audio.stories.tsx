@@ -13,7 +13,7 @@ export default {
 
 
 export const CardArticleAudioStory: Story = () => {
-    const leftColumn = acaiData.BODY.find((item: any) => item.LEFT_COLUMN)?.LEFT_COLUMN;
+    const leftColumn = acaiData.BODY.find((item: any) => item.SIDE_COLUMN)?.SIDE_COLUMN;
 
     if (!leftColumn) return <div>No audio data</div>;
     
