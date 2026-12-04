@@ -11,12 +11,13 @@
             "TITLE": "### A deeper look at Astragalus",
             "CONTENT": "Astragalus has been used in traditional medicine for centuries, while modern research is exploring its potential role in stress adaptation, immune function, metabolic balance and cellular aging. This makes it an interesting example of how traditional uses can intersect with contemporary science.\n\nIn this episode, we look at the mechanisms behind these effects and the nuances that matter when evaluating the evidence.\n\n**In this episode:**\n\n- Traditional Qi tonic and modern adaptogen\n\n- Polysaccharides, flavonoids and astragalosides\n\n- TA-65, telomerase and cellular aging\n\n- Immune and metabolic effects\n\n- Safety, timing and drug interactions",
             "ACCENT_COLOR": "#FFBD17",
-            "LEFT_COLUMN": {
+            "SIDE_COLUMN": {
                 "ICON": "/img/page/article/audio-icon.svg",
                 "CONTENT": "### Astragalus\n\n**Ancient Adaptogen, Longevity Hack, and the Critical Warnings You Must Know**\n\nDiscover key facts, research highlights and practical recommendations in this short audio companion.",
                 "AUDIO_URL": "https://letstag.app/audio/astragalus.mp3",
                 "BG_IMAGE": "/img/page/article/astragalus/astragalus-audio.avif",
-                "IMG_ALT": "Astragalus podcast audio player exploring immunity, stress adaptation, and cellular aging"
+                "IMG_ALT": "Astragalus podcast audio player exploring immunity, stress adaptation, and cellular aging",
+                "POSITION": "left"
             }
         },
         {

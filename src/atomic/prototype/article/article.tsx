@@ -185,27 +185,27 @@ const Article = ({ articleType, articleId }: ArticleProps) => {
             const hasBg = !!item.BG_COLOR;
             const markerColor = item.ACCENT_COLOR;
             const hasRightColumn = !!item.RIGHT_COLUMN;
-            const hasLeftColumn = !!item.LEFT_COLUMN;
+            const hasSideColumn = !!item.SIDE_COLUMN;
             return (
               <section
                 key={index}
                 className="article-content"
                 style={{ ["--marker-color" as any]: markerColor }}
               >
-                <div className={`${hasLeftColumn ? "article-section--audio-layout" : ""} ${hasLeftColumn && item.LEFT_COLUMN?.POSITION === "right" ? "article-section--audio-layout-reverse" : ""}`}>
-                {hasLeftColumn && (
+                <div className={`${hasSideColumn ? "article-section--audio-layout" : ""} ${hasSideColumn && item.SIDE_COLUMN?.POSITION === "right" ? "article-section--audio-layout-reverse" : ""}`}>
+                {hasSideColumn && (
                   <aside
                       className="article-section__left-audio"
-                      style={{ backgroundImage: `url(${item.LEFT_COLUMN?.BG_IMAGE})` }}
+                      style={{ backgroundImage: `url(${item.SIDE_COLUMN?.BG_IMAGE})` }}
                   >
-                      {item.LEFT_COLUMN?.ICON && (
-                          <img src={item.LEFT_COLUMN.ICON} alt={item.LEFT_COLUMN.IMG_ALT ?? ""} />
+                      {item.SIDE_COLUMN?.ICON && (
+                          <img src={item.SIDE_COLUMN.ICON} alt={item.SIDE_COLUMN.IMG_ALT ?? ""} />
                       )}
-                      {item.LEFT_COLUMN?.CONTENT && (
-                          <ReactMarkdown>{item.LEFT_COLUMN.CONTENT}</ReactMarkdown>
+                      {item.SIDE_COLUMN?.CONTENT && (
+                          <ReactMarkdown>{item.SIDE_COLUMN.CONTENT}</ReactMarkdown>
                       )}
-                      {item.LEFT_COLUMN?.AUDIO_URL && (
-                          <audio controls src={item.LEFT_COLUMN.AUDIO_URL}>
+                      {item.SIDE_COLUMN?.AUDIO_URL && (
+                          <audio controls src={item.SIDE_COLUMN.AUDIO_URL}>
                               Your browser does not support the audio element.
                           </audio>
                       )}
