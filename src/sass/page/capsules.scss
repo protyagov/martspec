@@ -1,0 +1,71 @@
+.capsules-page {
+
+    .capsules-hero, .capsules-hidden-ingredients, .capsules-advice, .capsules-outro {
+        margin-top: 3.5rem;
+        margin-bottom: 3.5rem;
+    }
+
+    .capsules-hero-image { width: 100%; max-width: 520px; margin: 0 auto; }
+
+    .capsules-hero h1, .capsules-hidden-ingredients > h1 {
+        font-size: clamp(2rem, 3vw, 3.5rem);
+        line-height: 1.08;
+    }
+
+    .capsules-fact {
+        background: #f8f2ff;
+        display: flex;
+        align-items: center;
+        padding: 1.15rem 1.35rem;
+        margin-top: 1rem;
+        border-radius: 1rem;
+
+    }
+
+    .capsules-hidden-ingredients, .capsules-outro { max-width: 760px; }
+
+    .capsules-ingredient {
+        margin-top: 1rem;
+        h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+    }
+
+    .capsules-advice {margin-bottom: 1rem;} > h2 { font-size: clamp(2rem, 3vw, 3rem); }
+
+    .capsules-advice-item {
+        margin-bottom: 1rem;
+        .accordion-header {
+            min-height: 4.7rem;
+            max-height: none;
+            padding: 1rem 1.5rem !important;
+            .title { max-width: calc(100% - 4rem); font-size: 1.9rem; }
+        }
+    }
+
+    .capsules-advice-content {
+        margin-top: 1.5rem;
+        border-radius: 12px;
+        padding: 1.2rem 1.5rem 1.5rem;
+        p { margin-bottom: 1rem; }
+        ul { margin: 0; }
+        li {
+            position: relative;
+            display: grid;
+            gap: .2rem;
+            padding-left: 1rem;
+            margin-top: .8rem;
+            font-size: 1.3rem;
+            line-height: 1.4;
+        }
+        li::before {
+            position: absolute;
+            top: .45rem;
+            left: 0;
+            width: .35rem;
+            height: .35rem;
+            content: "";
+            background: currentColor;
+            border-radius: 50%;
+        }
+        strong { font-family: os3; }
+    }
+}

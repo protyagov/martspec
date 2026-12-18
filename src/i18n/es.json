@@ -226,6 +226,48 @@
         "IMG6_ALT": "Báscula de peso corporal con cinta métrica e íconos que representan la salud del corazón, el estómago, las articulaciones y la sangre"
     },
     "CAPSULES": {
+        "ARTICLE": {
+            "MYTH": {
+                "TITLE": "EL MITO DE LOS INGREDIENTES «INACTIVOS»",
+                "INTRO": "Las etiquetas de los suplementos a menudo descartan los aditivos como «inactivos», dando a entender que son inofensivos. Este término es engañoso: estas sustancias químicas pueden interactuar con tu cuerpo o afectar la biodisponibilidad de los ingredientes activos. Por ejemplo:",
+                "HYPROMELLOSE": "La hipromelosa (un aglutinante para cápsulas veganas) puede ralentizar la absorción de nutrientes.",
+                "SILICON_DIOXIDE": "El dióxido de silicio (un agente antiaglomerante) podría acumularse en los órganos con el tiempo, aunque la investigación aún continúa."
+            },
+            "ADVICE": {
+                "TITLE": "¿QUÉ PUEDES HACER?",
+                "LABELS": {
+                    "TITLE": "Lee las etiquetas con atención",
+                    "INTRO": "Las etiquetas de ingredientes pueden revelar mucho sobre lo que realmente contiene tu suplemento. Tómate unos segundos adicionales para revisarlas y saber qué le estás dando a tu cuerpo.",
+                    "ITEM1": { "TITLE": "Revisa la lista de ingredientes", "TEXT": "Revisa siempre las listas de ingredientes de tus suplementos." },
+                    "ITEM2": { "TITLE": "Elige productos transparentes", "TEXT": "Busca productos que ofrezcan un desglose detallado de todos los componentes." },
+                    "ITEM3": { "TITLE": "Evita descripciones vagas", "TEXT": "Evita términos imprecisos como «sabores naturales» o «colorantes»." },
+                    "ITEM4": { "TITLE": "Comprueba las certificaciones", "TEXT": "Busca certificaciones como USDA Organic, Non-GMO o el sello de aprobación de la Vegan Society." }
+                },
+                "BRANDS": {
+                    "TITLE": "Elige marcas de buena reputación",
+                    "INTRO": "Los fabricantes fiables facilitan comprender exactamente qué contiene un suplemento. Busca marcas que sean transparentes sobre sus ingredientes y estándares de calidad.",
+                    "ITEM1": { "TITLE": "Prioriza la transparencia", "TEXT": "Opta por suplementos de fabricantes que prioricen la transparencia y el control de calidad." },
+                    "ITEM2": { "TITLE": "Elige fórmulas más limpias", "TEXT": "Selecciona marcas que divulguen por completo todos los aditivos y ofrezcan fórmulas de origen vegetal, sin colorantes y sin conservantes." }
+                },
+                "ALTERNATIVES": {
+                    "TITLE": "Considera alternativas",
+                    "INTRO": "Las cápsulas no son la única forma de tomar vitaminas. Otros formatos pueden ayudar a evitar algunos problemas relacionados con las cápsulas, aunque también pueden contener aditivos.",
+                    "ITEM1": { "TITLE": "Explora otros formatos", "TEXT": "Las tabletas o las vitaminas líquidas pueden evitar los inconvenientes asociados a las cápsulas, aunque pueden tener sus propios aditivos." }
+                },
+                "QUESTIONS": {
+                    "TITLE": "Haz preguntas",
+                    "INTRO": "Si un ingrediente o la descripción de un producto no están claros, solicita más información antes de añadir el suplemento a tu rutina.",
+                    "ITEM1": { "TITLE": "Solicita más información", "TEXT": "Si no estás seguro sobre algún ingrediente, ponte en contacto con el fabricante o consulta a profesionales de la salud." },
+                    "ITEM2": { "TITLE": "Habla sobre tu rutina de suplementos", "TEXT": "Comenta tu régimen de suplementos con un nutricionista o médico, especialmente si tienes alergias, problemas intestinales o afecciones autoinmunes." }
+                }
+            },
+            "HEAD5": "Una elección informada comienza con la transparencia.",
+            "DESC5": "Tómate tu tiempo para revisar, comparar y hacer preguntas.",
+            "OUTRO_TITLE": "Tu camino hacia el bienestar no debería incluir riesgos ocultos.",
+            "OUTRO_CAPTION": "Hecho con cariño por el equipo de Vitamin App.",
+            "OUTRO_APPLE_ALT": "Descarga la aplicación Vitamin en el App Store",
+            "OUTRO": "Exige transparencia. Lo que se deja fuera importa tanto como lo que se incluye."
+        },
         "HEAD": "Cápsulas de vitaminas: lo que las grandes farmacéuticas no quieren que sepas",
         "DESC": "Las cápsulas de vitaminas pueden contener mucho más que solo ingredientes activos. Sus cubiertas pueden incluir gelatina o materiales de origen vegetal, colorantes, rellenos y otros aditivos. Comprender qué hay en su interior puede ayudarte a elegir una cápsula que se adapte mejor a tu salud, estilo de vida y valores.",
         "HEAD2": "Cápsulas de gelatina frente a cápsulas veganas",
