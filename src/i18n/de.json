@@ -226,6 +226,48 @@
         "IMG6_ALT": "Personenwaage mit Maßband und Symbolen, die die Gesundheit von Herz, Magen, Gelenken und Blut darstellen"
     },
     "CAPSULES": {
+        "ARTICLE": {
+            "MYTH": {
+                "TITLE": "DER MYTHOS DER „INAKTIVEN“ INHALTSSTOFFE",
+                "INTRO": "Auf den Etiketten von Nahrungsergänzungsmitteln werden Zusatzstoffe oft als „inaktiv“ abgetan, was suggeriert, dass sie harmlos seien. Dieser Begriff ist irreführend – diese Chemikalien können mit Ihrem Körper interagieren oder die Bioverfügbarkeit der Wirkstoffe beeinträchtigen. Zum Beispiel:",
+                "HYPROMELLOSE": "Hypromellose (ein veganes Kapselbindemittel) kann die Nährstoffaufnahme verlangsamen.",
+                "SILICON_DIOXIDE": "Siliziumdioxid (ein Fließmittel) könnte sich im Laufe der Zeit in Organen anreichern, auch wenn die Forschung dazu noch läuft."
+            },
+            "ADVICE": {
+                "TITLE": "WAS KÖNNEN SIE TUN?",
+                "LABELS": {
+                    "TITLE": "Etiketten sorgfältig lesen",
+                    "INTRO": "Zutatenlisten können viel darüber verraten, was wirklich in Ihrem Nahrungsergänzungsmittel steckt. Nehmen Sie sich ein paar zusätzliche Sekunden Zeit, um sie zu prüfen und zu wissen, was Sie Ihrem Körper zuführen.",
+                    "ITEM1": { "TITLE": "Zutatenliste prüfen", "TEXT": "Überprüfen Sie immer die Zutatenlisten Ihrer Nahrungsergänzungsmittel." },
+                    "ITEM2": { "TITLE": "Transparente Produkte wählen", "TEXT": "Suchen Sie nach Produkten, die eine detaillierte Aufschlüsselung aller Bestandteile bieten." },
+                    "ITEM3": { "TITLE": "Vage Beschreibungen vermeiden", "TEXT": "Vermeiden Sie ungenaue Begriffe wie „natürliche Aromen“ oder „Farbstoffe“." },
+                    "ITEM4": { "TITLE": "Auf Zertifizierungen achten", "TEXT": "Achten Sie auf Zertifizierungen wie USDA Organic, Non-GMO oder von der Vegan Society anerkannte Siegel." }
+                },
+                "BRANDS": {
+                    "TITLE": "Seriöse Marken wählen",
+                    "INTRO": "Zuverlässige Hersteller machen es einfacher, genau zu verstehen, was in einem Nahrungsergänzungsmittel enthalten ist. Suchen Sie nach Marken, die bei ihren Inhaltsstoffen und Qualitätsstandards transparent sind.",
+                    "ITEM1": { "TITLE": "Transparenz priorisieren", "TEXT": "Entscheiden Sie sich für Nahrungsergänzungsmittel von Herstellern, die Transparenz und Qualitätskontrolle priorisieren." },
+                    "ITEM2": { "TITLE": "Reinere Formeln wählen", "TEXT": "Wählen Sie Marken, die alle Zusatzstoffe vollständig offenlegen und pflanzliche, farbstofffreie und konservierungsstofffreie Formeln anbieten." }
+                },
+                "ALTERNATIVES": {
+                    "TITLE": "Alternativen in Betracht ziehen",
+                    "INTRO": "Kapseln sind nicht die einzige Möglichkeit, Vitamine einzunehmen. Andere Formate können helfen, einige kapselbedingte Bedenken zu vermeiden, obwohl auch sie Zusatzstoffe enthalten können.",
+                    "ITEM1": { "TITLE": "Andere Formate erkunden", "TEXT": "Tabletten oder flüssige Vitamine können die mit Kapseln verbundenen Probleme umgehen, obwohl sie möglicherweise ihre eigenen Zusatzstoffe haben." }
+                },
+                "QUESTIONS": {
+                    "TITLE": "Fragen stellen",
+                    "INTRO": "Wenn ein Inhaltsstoff oder eine Produktbeschreibung unklar ist, bitten Sie um weitere Informationen, bevor Sie das Nahrungsergänzungsmittel in Ihre Routine aufnehmen.",
+                    "ITEM1": { "TITLE": "Weitere Informationen anfordern", "TEXT": "Wenn Sie sich bei einem Inhaltsstoff unsicher sind, wenden Sie sich an den Hersteller oder fragen Sie medizinisches Fachpersonal." },
+                    "ITEM2": { "TITLE": "Nahrungsergänzungsroutine besprechen", "TEXT": "Besprechen Sie Ihr Einnahmeschema mit einem Ernährungsberater oder Arzt – insbesondere wenn Sie Allergien, Darmprobleme oder Autoimmunerkrankungen haben." }
+                }
+            },
+            "HEAD5": "Eine fundierte Entscheidung beginnt mit Transparenz.",
+            "DESC5": "Nehmen Sie sich Zeit zum Prüfen, Vergleichen und Nachfragen.",
+            "OUTRO_TITLE": "Ihre Gesundheitsreise sollte keine versteckten Risiken bergen.",
+            "OUTRO_CAPTION": "Mit Sorgfalt erstellt vom Vitamin App-Team.",
+            "OUTRO_APPLE_ALT": "Vitamin-App im App Store herunterladen",
+            "OUTRO": "Fordern Sie Transparenz. Was weggelassen wird, ist genauso wichtig wie das, was enthalten ist."
+        },
         "HEAD": "Vitaminkapseln – Was Big Pharma Ihnen verschweigen will",
         "DESC": "Vitaminkapseln können mehr als nur Wirkstoffe enthalten. Ihre Hüllen können Gelatine oder pflanzliche Materialien, Farbstoffe, Füllstoffe und andere Zusatzstoffe enthalten. Wenn Sie verstehen, was drin ist, können Sie eine Kapsel wählen, die besser zu Ihrer Gesundheit, Ihrem Lebensstil und Ihren Werten passt.",
         "HEAD2": "Gelatine- vs. vegane Kapseln",

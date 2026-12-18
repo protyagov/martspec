@@ -1,5 +1,5 @@
 import * as React from "react";
-import _, { Locale } from "@/i18n/locale";
+import _ from "@/i18n/locale";
 import { Footer } from "@/atomic/organism/footer";
 import NavigationBar from "@/atomic/organism/navbar";
 import ImageI18N from "@/atomic/atom/img-i18n";
@@ -22,10 +22,46 @@ import { useBreadcrumbs } from "@/hooks/useBreadcrumbs";
 import Table, { TableData } from "@/atomic/molecule/table";
 import CardTitleTextButton from "@/atomic/molecule/card-title-text-button";
 import CardTitleTextImageCustom from "@/atomic/molecule/card-title-text-image-custom";
+import ButtonApple from "@/atomic/atom/button-apple";
 
+type AdviceCard = { id: string; color: string; iconColor: string; items: string[] };
+
+const adviceCards: AdviceCard[] = [
+    { id: "LABELS", color: "#fff1e8", iconColor: "#f4864a", items: ["ITEM1", "ITEM2", "ITEM3", "ITEM4"] },
+    { id: "BRANDS", color: "#e9f1ff", iconColor: "#5c9af7", items: ["ITEM1", "ITEM2"] },
+    { id: "ALTERNATIVES", color: "#e7f6db", iconColor: "#79be58", items: ["ITEM1"] },
+    { id: "QUESTIONS", color: "#f6e6f6", iconColor: "#dc73d4", items: ["ITEM1", "ITEM2"] },
+];
+
+function AdviceAccordion({ card }: { card: AdviceCard }) {
+    return (
+        <div className="capsules-advice-item">
+            <Accordion
+                title={_("CAPSULES.ARTICLE.ADVICE." + card.id + ".TITLE")}
+                bgColor={card.color}
+                expandIconColor={card.iconColor}
+                bgImg={{ src: "/img/page/vitamin/vitamin-list-header-minerals-bg.svg", width: 144, height: 130 }}
+                defaultExpanded={true}
+            >
+                <div className="capsules-advice-content " style={{backgroundColor: card.color }}>
+                    <p>{_("CAPSULES.ARTICLE.ADVICE." + card.id + ".INTRO")}</p>
+                    <ul>
+                        {card.items.map((item) => (
+                            <li key={item}>
+                                <strong>{_("CAPSULES.ARTICLE.ADVICE." + card.id + "." + item + ".TITLE")}</strong>
+                                <span>{_("CAPSULES.ARTICLE.ADVICE." + card.id + "." + item + ".TEXT")}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </Accordion>
+        </div>
+    );
+}
 
 export default function Capsules() {
     const items = useBreadcrumbs();
+    const appId = getAppId();
     const FIRST_COL = [
     "Source",
     "Dissolving_speed",
@@ -55,7 +91,7 @@ export default function Capsules() {
         <>
             <NavigationBar />
 
-            <div className="vitamin">
+            <div className="vitamin capsules-page">
                 <div className="row">
                     <Breadcrumb items={items} />
                 </div>
@@ -85,7 +121,7 @@ export default function Capsules() {
                         <h1>{_("CAPSULES.HEAD2")}</h1>
                         <p>{_("CAPSULES.DESC2")}</p>
                     </div>
-                
+
                     <div className="row mb-2">
                         <div className="col-12 pe-2 m-0">
                             <Table 
@@ -106,6 +142,7 @@ export default function Capsules() {
                             imgPosition="right-bottom"
                             imgH="8.2rem"
                             responsive={true}
+                            imgMobileH="10.5rem"
                             shadow={false}
                             bgColor="#F9F5FF"
                             primaryColor="#F9F5FF"
@@ -180,6 +217,72 @@ export default function Capsules() {
                                 primaryColor="#7B62FE"
                                 />
                             </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="capsules-hero mt-0">
+                    <div className="row align-items-center g-4">
+                        <div className="col-12 col-lg-5 order-lg-1">
+                            {<ImageI18N src="/img/page/vitamin/capsules-man.avif" w={520} h={430} cls="capsules-hero-image"/>}
+                        </div>
+                        <div className="col-12 col-lg-7 order-lg-2">
+                            <h1>{_("CAPSULES.ARTICLE.MYTH.TITLE")}</h1>
+                            <p>{_("CAPSULES.ARTICLE.MYTH.INTRO")}</p>
+                            <div className="capsules-fact mt-3"><span aria-hidden="true"></span><p>{_("CAPSULES.ARTICLE.MYTH.HYPROMELLOSE")}</p></div>
+                            <div className="capsules-fact mt-4"><span aria-hidden="true"></span><p>{_("CAPSULES.ARTICLE.MYTH.SILICON_DIOXIDE")}</p></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="capsules-advice">
+                    <div className="row mt-1 mb-0">
+                        <h2 className="row mt-5 px-2 mb-0">{_("CAPSULES.ARTICLE.ADVICE.TITLE")}</h2>
+                    </div>
+                    {adviceCards.map((card) => (
+                        <section key={`capsules-advice-${card.id}`} className="row mt-2 mb-0">
+                            <div className="col-12 d-flex flex-column">
+                                <AdviceAccordion card={card} />
+                            </div>
+                        </section>
+                    ))}
+                </section>
+
+                <section className="mt-1">
+                    <div className="row">
+                        <div>
+                            <CardTitleTextImageCustom
+                            cardHeight="8rem"
+                            title={_("CAPSULES.ARTICLE.HEAD5")}
+                            text={_("CAPSULES.ARTICLE.DESC5")}
+                            imgSrc="/img/page/vitamin/pill.avif"
+                            imgPosition="right-bottom"
+                            imgH="8.2rem"
+                            responsive={true}
+                            imgMobileH="13.8rem"
+                            shadow={false}
+                            bgColor="#F9F5FF"
+                            primaryColor="#F9F5FF"
+                            />
+                        </div>
+                    </div>
+                </section>
+
+                <section className="capsules-outro-cta">
+                    <div className="row align-items-center">
+                        <div className="col-12 col-lg-5 capsules-outro-copy">
+                            <h2>{_("CAPSULES.ARTICLE.OUTRO_TITLE")}</h2>
+                            <p>{_("CAPSULES.ARTICLE.OUTRO")}</p>
+                            <p className="capsules-outro-caption">{_("CAPSULES.ARTICLE.OUTRO_CAPTION")}</p>
+                            <ButtonApple appId={appId} appDownloadTitle={_("CAPSULES.ARTICLE.OUTRO_APPLE_ALT")} />
+                        </div>
+                        <div className="col-12 col-lg-7 capsules-outro-art">
+                            <img
+                                src="/img/page/vitamin/capsules-end.avif"
+                                className="capsules-outro-image"
+                                width={600}
+                                height={420}
+                            />
                         </div>
                     </div>
                 </section>

@@ -224,6 +224,22 @@
         "IMG6_ALT": "Body weight scale with measuring tape and icons representing heart, stomach, joint, and blood health"
     },
     "CAPSULES": {
+        "ARTICLE": {
+            "MYTH": { "TITLE": "THE 'INACTIVE' INGREDIENTS MYTH", "INTRO": "Supplement labels often dismiss additives as “inactive,” implying they’re harmless. This term is misleading—these chemicals can interact with your body or affect the bioavailability of the active ingredients. For example:", "HYPROMELLOSE": "Hypromellose (a vegan capsule binder) may slow nutrient absorption.", "SILICON_DIOXIDE": "Silicon Dioxide (a flow agent) could accumulate in organs over time, though research is still ongoing." },
+            "ADVICE": {
+                "TITLE": "WHAT CAN YOU DO?",
+                "LABELS": { "TITLE": "Read Labels Carefully", "INTRO": "Ingredient labels can reveal a lot about what’s really in your supplement. Take a few extra seconds to review them and know what you’re putting in your body.", "ITEM1": { "TITLE": "Review the ingredient list", "TEXT": "Always review the ingredient lists on your supplements." }, "ITEM2": { "TITLE": "Choose transparent products", "TEXT": "Look for products that provide a detailed breakdown of all components." }, "ITEM3": { "TITLE": "Avoid vague descriptions", "TEXT": "Avoid vague terms like “natural flavors” or “colorants.”" }, "ITEM4": { "TITLE": "Check for certifications", "TEXT": "Check for certifications such as USDA Organic, Non-GMO, or Vegan Society-approved." } },
+                "BRANDS": { "TITLE": "Choose Reputable Brands", "INTRO": "Reliable manufacturers make it easier to understand exactly what is in a supplement. Look for brands that are transparent about their ingredients and quality standards.", "ITEM1": { "TITLE": "Prioritize transparency", "TEXT": "Opt for supplements from manufacturers who prioritize transparency and quality control." }, "ITEM2": { "TITLE": "Choose cleaner formulas", "TEXT": "Select brands that fully disclose all additives and offer formulas that are plant-based, dye-free, and preservative-free." } },
+                "ALTERNATIVES": { "TITLE": "Consider Alternatives", "INTRO": "Capsules are not the only way to take vitamins. Other formats may help avoid some capsule-related concerns, although they can contain additives too.", "ITEM1": { "TITLE": "Explore other formats", "TEXT": "Tablets or liquid vitamins might bypass the issues associated with capsules, though they may have their own additives." } },
+                "QUESTIONS": { "TITLE": "Ask Questions", "INTRO": "If an ingredient or product description is unclear, ask for more information before adding the supplement to your routine.", "ITEM1": { "TITLE": "Request more information", "TEXT": "If you’re unsure about any ingredient, reach out to the manufacturer or consult healthcare professionals." }, "ITEM2": { "TITLE": "Discuss your supplement routine", "TEXT": "Discuss your supplement regimen with a nutritionist or doctor—especially if you have allergies, gut issues, or autoimmune conditions." } }
+            },
+            "HEAD5": "An informed choice starts with transparency.",
+            "DESC5": "Take time to review, compare, and ask questions.",
+            "OUTRO_TITLE": "Your wellness journey shouldn't include hidden risks.",
+            "OUTRO_CAPTION": "Made with care by the Vitamin App team.",
+            "OUTRO_APPLE_ALT": "Download the Vitamin app from the App Store",
+            "OUTRO": "Demand transparency.  What’s left out matters just as much as what’s put in."
+        },
         "HEAD": "Vitamin Capsules — What Big Pharma Does Not Want You to Know",
         "DESC": "Vitamin capsules may contain more than just active ingredients. Their shells can include gelatin or plant-based materials, dyes, fillers, and other additives. Understanding what’s inside can help you choose a capsule that better fits your health, lifestyle, and values.",
         "HEAD2": "Gelatin vs vegan capsules",
