@@ -226,6 +226,48 @@
         "IMG6_ALT": "Pèse-personne avec ruban à mesurer et icônes représentant la santé du cœur, de l'estomac, des articulations et du sang"
     },
     "CAPSULES": {
+        "ARTICLE": {
+            "MYTH": {
+                "TITLE": "LE MYTHE DES INGRÉDIENTS « INACTIFS »",
+                "INTRO": "Les étiquettes des compléments alimentaires qualifient souvent les additifs d'« inactifs », laissant entendre qu'ils sont inoffensifs. Ce terme est trompeur : ces substances chimiques peuvent interagir avec votre corps ou affecter la biodisponibilité des ingrédients actifs. Par exemple :",
+                "HYPROMELLOSE": "L'hypromellose (un liant pour gélules végétaliennes) peut ralentir l'absorption des nutriments.",
+                "SILICON_DIOXIDE": "Le dioxyde de silicium (un agent anti-agglomérant) pourrait s'accumuler dans les organes au fil du temps, bien que les recherches soient toujours en cours."
+            },
+            "ADVICE": {
+                "TITLE": "QUE POUVEZ-VOUS FAIRE ?",
+                "LABELS": {
+                    "TITLE": "Lisez attentivement les étiquettes",
+                    "INTRO": "Les étiquettes des ingrédients peuvent révéler beaucoup de choses sur ce que contient réellement votre complément. Prenez quelques secondes supplémentaires pour les examiner et savoir ce que vous ingérez.",
+                    "ITEM1": { "TITLE": "Examinez la liste des ingrédients", "TEXT": "Examinez toujours les listes d'ingrédients de vos compléments alimentaires." },
+                    "ITEM2": { "TITLE": "Choisissez des produits transparents", "TEXT": "Recherchez des produits qui fournissent une liste détaillée de tous les composants." },
+                    "ITEM3": { "TITLE": "Évitez les descriptions vagues", "TEXT": "Évitez les termes vagues tels que « arômes naturels » ou « colorants »." },
+                    "ITEM4": { "TITLE": "Vérifiez les certifications", "TEXT": "Recherchez des certifications telles que USDA Organic, Non-GMO ou le label Vegan Society." }
+                },
+                "BRANDS": {
+                    "TITLE": "Choisissez des marques réputées",
+                    "INTRO": "Les fabricants fiables permettent de comprendre plus facilement ce que contient exactement un complément. Recherchez des marques transparentes sur leurs ingrédients et leurs normes de qualité.",
+                    "ITEM1": { "TITLE": "Privilégiez la transparence", "TEXT": "Optez pour des compléments provenant de fabricants qui donnent la priorité à la transparence et au contrôle qualité." },
+                    "ITEM2": { "TITLE": "Choisissez des formules plus propres", "TEXT": "Sélectionnez des marques qui divulguent intégralement tous les additifs et proposent des formules végétales, sans colorants et sans conservateurs." }
+                },
+                "ALTERNATIVES": {
+                    "TITLE": "Envisagez des alternatives",
+                    "INTRO": "Les gélules ne sont pas la seule façon de prendre des vitamines. D'autres formats peuvent aider à éviter certains problèmes liés aux gélules, bien qu'ils puissent également contenir des additifs.",
+                    "ITEM1": { "TITLE": "Explorez d'autres formats", "TEXT": "Les comprimés ou les vitamines liquides peuvent éviter les problèmes liés aux gélules, bien qu'ils puissent contenir leurs propres additifs." }
+                },
+                "QUESTIONS": {
+                    "TITLE": "Posez des questions",
+                    "INTRO": "Si un ingrédient ou la description d'un produit n'est pas clair, demandez plus d'informations avant d'ajouter le complément à votre routine.",
+                    "ITEM1": { "TITLE": "Demandez plus d'informations", "TEXT": "Si vous avez un doute sur un ingrédient, contactez le fabricant ou consultez des professionnels de santé." },
+                    "ITEM2": { "TITLE": "Discutez de votre routine de supplémentation", "TEXT": "Discutez de votre programme de compléments alimentaires avec un nutritionniste ou un médecin, surtout si vous souffrez d'allergies, de troubles intestinaux ou de maladies auto-immunes." }
+                }
+            },
+            "HEAD5": "Un choix éclairé commence par la transparence.",
+            "DESC5": "Prenez le temps d'examiner, de comparer et de poser des questions.",
+            "OUTRO_TITLE": "Votre parcours bien-être ne devrait pas comporter de risques cachés.",
+            "OUTRO_CAPTION": "Conçu avec soin par l'équipe Vitamin App.",
+            "OUTRO_APPLE_ALT": "Téléchargez l'application Vitamin sur l'App Store",
+            "OUTRO": "Exigez la transparence. Ce qui est exclu est tout aussi important que ce qui est inclus."
+        },
         "HEAD": "Gélules de vitamines — Ce que l'industrie pharmaceutique ne veut pas que vous sachiez",
         "DESC": "Les gélules de vitamines peuvent contenir bien plus que des ingrédients actifs. Leurs enveloppes peuvent inclure de la gélatine ou des matériaux d'origine végétale, des colorants, des agents de remplissage et d'autres additifs. Comprendre ce qu'il y a à l'intérieur peut vous aider à choisir une gélule qui correspond mieux à votre santé, votre style de vie et vos valeurs.",
         "HEAD2": "Gélules en gélatine vs gélules végétaliennes",
