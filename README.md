@@ -38,7 +38,7 @@ stateDiagram-v2
 
     [*] --> Main: clone repo
     Main --> MS_123: Create your branch
-    MS_123 --> PullRequest: Create PR to main
+    MS_123 --> PullRequest: Create PR to master
     note left of MS_123
       Name it with Jira ticket.
       Example MS-123
@@ -50,12 +50,17 @@ stateDiagram-v2
     Main --> martspec.com: deploy to website
     martspec.com --> [*]
     note left of martspec.com
-      git checkout main
-      yarn deploy
+      GitHub Actions builds and deploys on merge to master.
     end note
 
 
 ```
+
+## Deployment
+
+Merging a change into `master` automatically builds the site and publishes it to the `gh-pages` branch using GitHub Actions. Configure GitHub Pages to deploy from the `gh-pages` branch at the repository root. The workflow requires `contents: write` permission, which it requests in its workflow file.
+
+To deploy manually, run `yarn deploy`.
 
 ## Ladle stories
 
