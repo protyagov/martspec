@@ -1,15 +1,21 @@
 {
-    "ALEX": {
-        "NAME": "亚历克斯",
-        "TITLE": "iOS开发工程师",
-        "AVATAR": "/img/page/team/team_alex.webp",
-        "LINK": "https://www.linkedin.com/in/protyagov/"
-    },
     "SERGEY_K": {
         "NAME": "谢尔盖",
         "TITLE": "质量保证工程师",
         "AVATAR": "/img/page/team/team_sergeyK.webp",
         "LINK": "https://www.linkedin.com/in/sergei-krivonosov-50a50425b/"
+    },
+    "VICTORIA": {
+        "NAME": "维卡",
+        "TITLE": "产品设计负责人",
+        "AVATAR": "/img/page/team/team_vika.webp",
+        "LINK": ""
+    },
+    "ALEX": {
+        "NAME": "亚历克斯",
+        "TITLE": "iOS开发工程师",
+        "AVATAR": "/img/page/team/team_alex.webp",
+        "LINK": "https://www.linkedin.com/in/protyagov/"
     },
     "VITALY_V": {
         "NAME": "维塔利",
@@ -29,23 +35,11 @@
         "AVATAR": "/img/page/team/team_leyli.webp",
         "LINK": "https://www.linkedin.com/in/leyli-trifonova-389316376/"
     },
-    "VICTORIA": {
-        "NAME": "维卡",
-        "TITLE": "UI/UX 设计师",
-        "AVATAR": "/img/page/team/team_vika.webp",
-        "LINK": ""
-    },
     "EVGEN": {
         "NAME": "叶夫根尼",
         "TITLE": "网页开发工程师",
         "AVATAR": "/img/page/team/team_evgeny.webp",
         "LINK": "https://www.linkedin.com/in/evgen-khamitcevich"
-    },
-    "KSENIA": {
-        "NAME": "克谢尼娅",
-        "TITLE": "UI/UX 设计师",
-        "AVATAR": "/img/page/team/team_ksenia.webp",
-        "LINK": ""
     },
     "DANIL": {
         "NAME": "达尼尔",
@@ -59,12 +53,6 @@
         "AVATAR": "/img/page/team/team_irina.webp",
         "LINK": "https://www.linkedin.com/in/irina-dedova/"
     },
-    "DIMA": {
-        "NAME": "季马",
-        "TITLE": "网页开发工程师",
-        "AVATAR": "/img/page/team/team_dima.webp",
-        "LINK": ""
-    },
     "DIANA": {
         "NAME": "迪亚娜",
         "TITLE": "iOS开发工程师",
@@ -75,6 +63,24 @@
         "NAME": "维卡",
         "TITLE": "UI/UX 设计师",
         "AVATAR": "/img/page/team/team_vikaS.webp",
+        "LINK": ""
+    },
+    "ELMIRA": {
+        "NAME": "埃尔米拉",
+        "TITLE": "质量保证工程师",
+        "AVATAR": "/img/page/team/team_elmira.webp",
+        "LINK": ""
+    },
+    "JULIA_K": {
+        "NAME": "尤利娅",
+        "TITLE": "UI/UX 设计师",
+        "AVATAR": "/img/page/team/team_placeholder.webp",
+        "LINK": ""
+    },
+    "DANYLO": {
+        "NAME": "达尼洛",
+        "TITLE": "内容营销经理",
+        "AVATAR": "/img/page/team/team_placeholder.webp",
         "LINK": ""
     }
 }
