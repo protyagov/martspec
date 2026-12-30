@@ -1,15 +1,21 @@
 {
-    "ALEX": {
-        "NAME": "एलेक्स",
-        "TITLE": "iOS डेवलपर",
-        "AVATAR": "/img/page/team/team_alex.webp",
-        "LINK": "https://www.linkedin.com/in/protyagov/"
-    },
     "SERGEY_K": {
         "NAME": "सर्गेई",
         "TITLE": "QA इंजीनियर",
         "AVATAR": "/img/page/team/team_sergeyK.webp",
         "LINK": "https://www.linkedin.com/in/sergei-krivonosov-50a50425b/"
+    },
+    "VICTORIA": {
+        "NAME": "विका",
+        "TITLE": "प्रोडक्ट डिज़ाइन लीड",
+        "AVATAR": "/img/page/team/team_vika.webp",
+        "LINK": ""
+    },
+    "ALEX": {
+        "NAME": "एलेक्स",
+        "TITLE": "iOS डेवलपर",
+        "AVATAR": "/img/page/team/team_alex.webp",
+        "LINK": "https://www.linkedin.com/in/protyagov/"
     },
     "VITALY_V": {
         "NAME": "विटाली",
@@ -29,23 +35,11 @@
         "AVATAR": "/img/page/team/team_leyli.webp",
         "LINK": "https://www.linkedin.com/in/leyli-trifonova-389316376/"
     },
-    "VICTORIA": {
-        "NAME": "विका",
-        "TITLE": "UI/UX डिज़ाइनर",
-        "AVATAR": "/img/page/team/team_vika.webp",
-        "LINK": ""
-    },
     "EVGEN": {
         "NAME": "एव्गेनि",
         "TITLE": "वेब डेवलपर",
         "AVATAR": "/img/page/team/team_evgeny.webp",
         "LINK": "https://www.linkedin.com/in/evgen-khamitcevich"
-    },
-    "KSENIA": {
-        "NAME": "क्सेनिया",
-        "TITLE": "UI/UX डिज़ाइनर",
-        "AVATAR": "/img/page/team/team_ksenia.webp",
-        "LINK": ""
     },
     "DANIL": {
         "NAME": "दानिल",
@@ -59,12 +53,6 @@
         "AVATAR": "/img/page/team/team_irina.webp",
         "LINK": "https://www.linkedin.com/in/irina-dedova/"
     },
-    "DIMA": {
-        "NAME": "दिमा",
-        "TITLE": "वेब डेवलपर",
-        "AVATAR": "/img/page/team/team_dima.webp",
-        "LINK": ""
-    },
     "DIANA": {
         "NAME": "डायना",
         "TITLE": "iOS डेवलपर",
@@ -75,6 +63,24 @@
         "NAME": "विका",
         "TITLE": "UI/UX डिज़ाइनर",
         "AVATAR": "/img/page/team/team_vikaS.webp",
+        "LINK": ""
+    },
+    "ELMIRA": {
+        "NAME": "एल्मिरा",
+        "TITLE": "QA इंजीनियर",
+        "AVATAR": "/img/page/team/team_elmira.webp",
+        "LINK": ""
+    },
+    "JULIA_K": {
+        "NAME": "जूलिया",
+        "TITLE": "UI/UX डिज़ाइनर",
+        "AVATAR": "/img/page/team/team_placeholder.webp",
+        "LINK": ""
+    },
+    "DANYLO": {
+        "NAME": "डेनिलो",
+        "TITLE": "कंटेंट मार्केटिंग मैनेजर",
+        "AVATAR": "/img/page/team/team_placeholder.webp",
         "LINK": ""
     }
 }
